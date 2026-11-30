@@ -270,6 +270,7 @@ services:
       HOMEPAGE_VAR_CALENDAR_URL: ${CALENDAR_ICAL_URL}
     volumes:
       - ./data/homepage:/app/config
+      - ./data/homepage/sw.js:/app/public/sw.js:ro   # instant-load service worker (homepage/README.md)
     security_opt: [no-new-privileges:true]
     labels:
       - "traefik.enable=true"
