@@ -3,7 +3,7 @@ theme: dark
 color: slate
 headerStyle: clean
 statusStyle: dot
-target: _self
+target: _blank
 hideVersion: true
 useEqualHeights: true
 layout:
