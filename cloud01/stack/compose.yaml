@@ -271,6 +271,7 @@ services:
     volumes:
       - ./data/homepage:/app/config
       - ./data/homepage/sw.js:/app/public/sw.js:ro   # instant-load service worker (homepage/README.md)
+      - ./data/homepage/icons:/app/public/icons:ro   # local icons (homepage/localize-icons.sh)
     security_opt: [no-new-privileges:true]
     labels:
       - "traefik.enable=true"

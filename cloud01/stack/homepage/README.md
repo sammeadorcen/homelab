@@ -30,3 +30,13 @@ calendar) is always fetched live.
 After editing the dashboard layout, each device shows the old layout once
 and the new one from the next load (Homepage also reloads itself when it
 notices a config change).
+
+## Local icons
+
+`localize-icons.sh` downloads every `name.png` / `sh-name.png` icon in
+`services.yaml` and `bookmarks.yaml` into `data/homepage/icons/` and rewrites
+the config to `/icons/name.png`. Compose mounts that folder at
+`/app/public/icons`, so the icons are served by Homepage itself, never vanish
+when an upstream icon library renames or drops one, and are cached by the
+service worker. Re-run it after adding a service; icons already local are
+skipped. `mdi-` and `si-` icons are left on the CDN because Homepage styles them.
