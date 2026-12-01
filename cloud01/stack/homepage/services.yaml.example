@@ -121,7 +121,7 @@
           username: "{{HOMEPAGE_VAR_GRAFANA_USER}}"
           password: "{{HOMEPAGE_VAR_GRAFANA_PASSWORD}}"
     - Prometheus:
-        icon: prometheus.png
+        icon: sh-prometheus.png
         href: https://prometheus.cloud.example.com
         description: Metrics collection
         server: cloud01
