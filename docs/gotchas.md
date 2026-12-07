@@ -102,4 +102,6 @@ Each of these cost at least an hour. Most of them fail silently.
   (the default), Linode's own bootloader reads `/boot/grub/grub.cfg`, so leave
   every device unticked, choose **Continue without installing GRUB**, then run
   `sudo update-grub`. Only a **Direct Disk** boot setting would use the on-disk
-  copy.
+  copy. Lock the answer in so upgrades (including unattended ones) never ask
+  again: `grub-pc/install_devices` empty and `grub-pc/install_devices_empty`
+  true in debconf (`sudo debconf-show grub-pc | grep install_devices`).
