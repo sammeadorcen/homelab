@@ -96,3 +96,10 @@ Each of these cost at least an hour. Most of them fail silently.
 - **Debian cloud images log SSH to journald**, so fail2ban needs `backend = systemd`.
 - **Real-Debrid blocks datacenter IPs.** Anything that streams through it has to
   run at home, not on the VPS.
+- **Linode: "GRUB was previously installed to a disk that is no longer present."**
+  An `apt upgrade` of `grub-pc` can ask where to install GRUB after Linode
+  maintenance changes the disk ID. With the Linode boot setting on **GRUB 2**
+  (the default), Linode's own bootloader reads `/boot/grub/grub.cfg`, so leave
+  every device unticked, choose **Continue without installing GRUB**, then run
+  `sudo update-grub`. Only a **Direct Disk** boot setting would use the on-disk
+  copy.
